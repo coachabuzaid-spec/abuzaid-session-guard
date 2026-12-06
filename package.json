@@ -1,6 +1,6 @@
 {
   "name": "abuzaid-session-guard",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": true,
   "type": "module",
   "description": "Clock-injected session timer core for foreground/background restoration",
@@ -10,5 +10,14 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coachabuzaid-spec/abuzaid-session-guard.git"
+  },
+  "homepage": "https://github.com/coachabuzaid-spec/abuzaid-session-guard#readme",
+  "bugs": {
+    "url": "https://github.com/coachabuzaid-spec/abuzaid-session-guard/issues"
   }
 }
