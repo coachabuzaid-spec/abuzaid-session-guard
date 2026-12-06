@@ -1,6 +1,6 @@
 {
   "name": "abuzaid-session-guard",
-  "version": "0.1.0-alpha.3",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Clock-injected session timer core for foreground/background restoration",
