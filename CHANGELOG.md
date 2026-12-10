@@ -1,3 +1,7 @@
+## 1.1.0-beta.1
+
+- Add explicit independent-clock reconciliation with regression coverage. Existing APIs unchanged.
+
 # Changelog
 
 ## 1.0.0

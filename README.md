@@ -26,3 +26,7 @@ Source code is licensed under Apache-2.0; see LICENSE and NOTICE. The Coach Abuz
 
 ## Alpha.3 changes
 Adds persistence, idempotent start, rollback and overflow regression tests. Forward wall-clock jumps still require an independent time source.
+
+## 1.1.0-beta.1: independent clock reconciliation
+
+The additive reconcile(snapshot, now, verifiedDeltaMs) function lets the host explicitly supply a verified elapsed interval since the snapshot anchor. It reanchors a running timer to the new wall clock without counting a wall-clock jump. It returns a discrepancy flag and never changes the original snapshot. Paused timers require zero delta. The caller must establish the independent interval; do not supply a guessed interval or use a process-relative clock across a restart without a valid continuity source. Existing 1.0 APIs remain unchanged. This beta is not the stable release.
